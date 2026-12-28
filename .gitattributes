@@ -1,0 +1,3 @@
+# Preserve the precise bytes verified by SHA256SUMS, including CSV line endings.
+* -text
+*.npz binary

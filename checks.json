@@ -1,0 +1,31 @@
+{
+  "T1": {
+    "reducedD": [
+      2,
+      1
+    ],
+    "twoPoints": [
+      0,
+      3
+    ],
+    "identityPoints": [
+      -3,
+      -2,
+      -1,
+      0,
+      3
+    ],
+    "alphabet": [
+      -1,
+      0,
+      1
+    ],
+    "fixedCurrents": "beta=I2, betaPrime=O^T for each test"
+  },
+  "T2": {
+    "bits": [
+      192,
+      320
+    ]
+  }
+}
